@@ -1,0 +1,6 @@
+Small sets for quick testing
+Sample sets:
+Set1: a
+Set2: a b
+Set3: a b c
+Set4: 1 2 3 4

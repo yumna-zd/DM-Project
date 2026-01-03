@@ -1,0 +1,24 @@
+Test Case 1: Union with no common elements
+Set A: {1, 2, 3}
+Set B: {4, 5, 6}
+Expected: {1, 2, 3, 4, 5, 6}
+
+Test Case 2: Union with all common elements
+Set A: {a, b, c}
+Set B: {a, b, c}
+Expected: {a, b, c}
+
+Test Case 3: Intersection with partial overlap
+Set A: {1, 2, 3, 4, 5}
+Set B: {3, 4, 5, 6, 7}
+Expected: {3, 4, 5}
+
+Test Case 4: Intersection with no overlap
+Set A: {apple, banana}
+Set B: {cherry, date}
+Expected: { }
+
+Test Case 5: Difference operation
+Set A: {1, 2, 3, 4}
+Set B: {3, 4, 5, 6}
+Expected: {1, 2}

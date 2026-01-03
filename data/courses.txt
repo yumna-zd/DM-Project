@@ -1,0 +1,5 @@
+Academic course sets:
+sample sets:
+ComputerScience: CS101 Programming Fundamentals CS201 DataStructures Algorithms
+Mathematics: MATH101 Calculus MATH 201 LinearAlgebra
+Physics: PHY101 Applied Physics

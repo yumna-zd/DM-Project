@@ -1,0 +1,11 @@
+Test Case 1: Different sizes
+Set A: {x}
+Set B: {1, 2, 3}
+Expected pairs: 3
+Result: {(x,1), (x,2), (x,3)}
+
+Test Case 2: Empty set
+Set A: {}
+Set B: {1, 2}
+Expected pairs: 0
+Result: {∅}

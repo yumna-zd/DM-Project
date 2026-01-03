@@ -1,0 +1,27 @@
+Test Case 1: Empty Set A
+Set A: {}
+Set B: {1, 2, 3}
+Union Expected: {1, 2, 3}
+Intersection Expected: { }
+Difference Expected: { }
+
+Test Case 2: Both Empty Sets
+Set A: {}
+Set B: {}
+Union Expected: { }
+Intersection Expected: { }
+Difference Expected: { }
+Equality Expected: True
+
+Test Case 3: Single Element Sets
+Set A: {5}
+Set B: {5}
+Union Expected: {5}
+Intersection Expected: {5}
+Difference Expected: { }
+Equality Expected: True
+
+Test Case 4: Large Set Difference
+Set A: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+Set B: {1}
+Difference Expected: {2, 3, 4, 5, 6, 7, 8, 9, 10}
